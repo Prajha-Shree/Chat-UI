@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">Chats</div>
+
+        <div class="chat-list">
+            <div class="chat-user active">
+                <img src="https://i.pravatar.cc/40?img=1">
+                <div>
+                    <h4>Alex</h4>
+                    <p>Typing...</p>
+                </div>
+            </div>
+
+            <div class="chat-user">
+                <img src="https://i.pravatar.cc/40?img=2">
+                <div>
+                    <h4>Maria</h4>
+                    <p>See you soon!</p>
+                </div>
+            </div>
+
+            <div class="chat-user">
+                <img src="https://i.pravatar.cc/40?img=3">
+                <div>
+                    <h4>John</h4>
+                    <p>Thanks 👍</p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Chat Area -->
+    <section class="chat-window">
+        <div class="chat-header">
+            <img src="https://i.pravatar.cc/40?img=1">
+            <h3>Alex</h3>
+        </div>
+
+        <div class="messages">
+            <div class="message received">
+                Hey! How are you?
+            </div>
+
+            <div class="message sent">
+                I'm good! What about you?
+            </div>
+
+            <div class="message received">
+                Doing great 😊
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input type="text" placeholder="Type a message...">
+            <button>Send</button>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
